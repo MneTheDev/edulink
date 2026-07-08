@@ -1,0 +1,10 @@
+{
+  "entrypoint": "index.ts",
+  "compilerOptions": {
+    "lib": ["deno.ns", "deno.window", "dom"]
+  },
+  "imports": {
+    "../_shared/cors.ts": "../_shared/cors.ts",
+    "../_shared/auth.ts": "../_shared/auth.ts"
+  }
+}
